@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Slideshow</string>
+    <string name="back">Back</string>
+    <string name="next">Next</string>
+    <string name="go">Go</string>
+    <string name="picture_number">Picture number</string>
+    <string name="position">%1$d of %2$d</string>
+    <string name="number_error">Enter a number from 1 to %d</string>
+    <string name="mercury_caption">Mercury: the smallest planet, and the closest one to the Sun.</string>
+    <string name="venus_caption">Venus: the hottest planet, wrapped in thick clouds.</string>
+    <string name="earth_caption">Earth: our home, and the only place known to have life.</string>
+    <string name="mars_caption">Mars: The Red Planet gets its color from rusty dust.</string>
+    <string name="jupiter_caption">Jupiter: the largest planet, known for its Great Red Spot.</string>
+    <string name="saturn_caption">Saturn: famous for its bright rings of ice and rock.</string>
+</resources>
